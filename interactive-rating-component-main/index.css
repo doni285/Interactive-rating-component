@@ -1,0 +1,155 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.font {
+    font-family: "Overpass", sans-serif;
+    font-weight: 400;
+}
+
+/* ===== BODY CENTERING ===== */
+body {
+    background-color: hsl(216, 12%, 8%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* ===== CARD (FRONT + BACK) ===== */
+#front,
+#back {
+    background-color: hsl(213, 19%, 18%);
+    width: 100%;
+    max-width: 380px;
+    color: white;
+    padding: 25px;
+    border-radius: 20px;
+}
+
+/* ===== STAR ===== */
+.star {
+    background-color: hsl(214, 10%, 27%);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+/* ===== TEXT ===== */
+h1 {
+    padding-bottom: 10px;
+}
+
+p {
+    color: hsl(217, 12%, 63%);
+    line-height: 1.6;
+    padding-bottom: 25px;
+}
+
+/* ===== BUTTONS ===== */
+.buttons {
+    display: flex;
+    justify-content: space-between;
+}
+
+.buttons button {
+    background-color: hsl(214, 10%, 27%);
+    color: hsl(217, 12%, 63%);
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.buttons button:hover {
+    background-color: hsl(25, 97%, 53%);
+    color: hsl(216, 12%, 8%);
+}
+
+/* ACTIVE STATE  */
+.buttons button.active {
+    background-color: white;
+    color: hsl(216, 12%, 8%);
+}
+
+/* ===== SUBMIT BUTTON ===== */
+#submit {
+    width: 100%;
+    padding: 15px;
+    border-radius: 50px;
+    font-size: 16px;
+    letter-spacing: 2px;
+    color: hsl(216, 12%, 8%);
+    font-weight: 700;
+    background-color: hsl(25, 97%, 53%);
+    border: none;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+#submit:hover {
+    background-color: white;
+}
+
+/* ===== BACK CARD ===== */
+#back {
+    display: none;
+    text-align: center;
+}
+
+#back img {
+    margin: 20px auto;
+    display: block;
+}
+
+#display {
+    color: hsl(25, 97%, 53%);
+    background-color: hsl(214, 10%, 27%);
+    width: fit-content;
+    padding: 8px 15px;
+    border-radius: 30px;
+    margin: 0 auto 20px auto;
+}
+
+/* ===== TABLET ===== */
+@media (min-width: 768px) {
+    .buttons button {
+        width: 60px;
+        height: 60px;
+        font-size: 18px;
+    }
+
+    #submit {
+        font-size: 18px;
+    }
+}
+
+/* ===== MOBILE (SMALL SCREENS) ===== */
+@media (max-width: 400px) {
+    #front,
+    #back {
+        padding: 20px;
+    }
+
+    .buttons button {
+        width: 45px;
+        height: 45px;
+        font-size: 14px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    p {
+        font-size: 14px;
+    }
+}
